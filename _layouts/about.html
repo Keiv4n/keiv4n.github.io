@@ -32,7 +32,24 @@ layout: default
       {%- endif %}
     </div>
     {%- endif %}
-    <div class="clearfix" style="text-align: justify">
+    <style>
+      .home-biography > p {
+        font-family: Roboto, sans-serif;
+        font-weight: 400;
+      }
+      .home-biography > p > a {
+        font-family: inherit;
+        font-weight: inherit;
+      }
+      @media (max-width: 575.98px) {
+        .home-biography > p {
+          font-size: 16.17px;
+          line-height: 1.65;
+          text-align: left;
+        }
+      }
+    </style>
+    <div class="clearfix home-biography" style="text-align: justify">
       {{ content }}
     </div>
     <!-- News -->
