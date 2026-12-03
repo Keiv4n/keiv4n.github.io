@@ -30,7 +30,3 @@ Before joining EPFL, I received my M.Sc. in Communications Engineering from the 
   <img class="repo-img-light" src="{{ '/assets/img/research_overview_home.svg' | relative_url }}" alt="Structure-aware learning from graph and temporal dependencies in sensor data" width="800" height="300" style="width: 100%; max-width: 800px; height: auto; margin: 0 auto;">
   <img class="repo-img-dark" src="{{ '/assets/img/research_overview_home_dark.svg' | relative_url }}" alt="Structure-aware learning from graph and temporal dependencies in sensor data" width="800" height="300" style="width: 100%; max-width: 800px; height: auto; margin: 0 auto;">
 </div>
-
-> 📣 I welcome research discussions and collaborations in signal processing, machine learning, and computational sensing. Feel free to get in touch via email.
-
-For a complete list of publications, check my [Google Scholar page](https://scholar.google.com/citations?hl=en&user=3qQfrzwAAAAJ).
