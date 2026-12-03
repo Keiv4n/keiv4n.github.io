@@ -129,6 +129,16 @@ blockquote p {
 @media (max-width: 575.98px) {
   .profile {
     width: 70%;
+
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      object-position: center;
+      border-radius: 50% !important;
+    }
   }
 
   .profile.float-left,
