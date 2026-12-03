@@ -27,7 +27,8 @@ During my Ph.D., I was a visiting researcher at the [University of Cambridge](ht
 Before joining EPFL, I received my M.Sc. in Communications Engineering from the [College of Electrical Engineering and Computer Science](https://eecs-en.site.nthu.edu.tw/) at [National Tsing Hua University (NTHU)](https://nthu-en.site.nthu.edu.tw/) in Taiwan, where I conducted research in the [Wireless Communications and Signal Processing (WCSP) Laboratory](https://www.ee.nthu.edu.tw/cychi/) under the supervision of [Prof. Chong-Yung Chi](https://scholar.google.com.tw/citations?user=QzDAeT8AAAAJ&hl=en).
 
 <div style="clear: both; margin: 1.25rem 0 1.5rem; text-align: center;">
-  <img src="{{ '/assets/img/research_overview_home.svg' | relative_url }}" alt="Structure-aware learning from graph and temporal dependencies in sensor data" width="800" height="300" style="display: block; width: 100%; max-width: 800px; height: auto; margin: 0 auto;">
+  <img class="repo-img-light" src="{{ '/assets/img/research_overview_home.svg' | relative_url }}" alt="Structure-aware learning from graph and temporal dependencies in sensor data" width="800" height="300" style="width: 100%; max-width: 800px; height: auto; margin: 0 auto;">
+  <img class="repo-img-dark" src="{{ '/assets/img/research_overview_home_dark.svg' | relative_url }}" alt="Structure-aware learning from graph and temporal dependencies in sensor data" width="800" height="300" style="width: 100%; max-width: 800px; height: auto; margin: 0 auto;">
 </div>
 
 > 📣 I welcome research discussions and collaborations in signal processing, machine learning, and computational sensing. Feel free to get in touch via email.
