@@ -129,25 +129,6 @@ blockquote p {
 @media (max-width: 575.98px) {
   .profile {
     width: 70%;
-
-    // Anchor the portrait crop to the top to retain the full hairline.
-    picture {
-      display: block;
-      width: 100%;
-      aspect-ratio: 1 / 1;
-      overflow: hidden;
-      border-radius: 50%;
-    }
-
-    img {
-      display: block;
-      width: 100%;
-      height: 100%;
-      max-width: 100%;
-      object-fit: cover;
-      object-position: center top;
-      border-radius: 50% !important;
-    }
   }
 
   .profile.float-left,
