@@ -744,8 +744,43 @@ progress {
      height: inherit;
  }
 
+// Consistent typography for the homepage biography and News.
+.home-biography > p,
+.news table td,
+.news table th,
+.news > p {
+  font-family: Roboto, sans-serif;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.65;
+  text-align: justify;
+}
+
+.home-biography > p a,
+.news table td a {
+  font-family: inherit;
+  font-weight: inherit;
+}
+
+.home-biography > p strong,
+.home-biography > p b,
+.news table strong,
+.news table b,
 .news table th {
   font-weight: 700;
+}
+
+.news table th {
+  text-align: left;
+}
+
+@media (max-width: 575.98px) {
+  .home-biography > p,
+  .news table td,
+  .news table th,
+  .news > p {
+    font-size: 16.17px;
+  }
 }
 
 @media (max-width: 768px) {
