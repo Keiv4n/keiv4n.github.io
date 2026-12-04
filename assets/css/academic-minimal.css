@@ -141,7 +141,13 @@ body.academic-site {
   align-items: start;
 }
 @media(min-width:992px) {
-  .academic-about-grid, .academic-section-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); column-gap: 2rem; }
+  .academic-about-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); column-gap: 2rem; }
+  .academic-section-grid { grid-template-columns: minmax(0, 1fr); }
+  .academic-site #navbar .academic-menu > .navbar-nav {
+    margin-left: auto !important;
+    margin-right: 0 !important;
+  }
+  .academic-site #navbar .academic-nav-appearance { margin-left: .35rem; }
 }
 .home-profile-panel { text-align: center; padding: 20px 10px 0; min-width: 0; }
 .home-profile-panel figure { margin: 0 auto; width: 270px; max-width: 100%; }
