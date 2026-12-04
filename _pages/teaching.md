@@ -138,7 +138,7 @@ nav_order: 4
 </style>
 
 <div class="teaching-content">
-  <p>My teaching experience spans machine learning, data science, signal processing, mathematical analysis, convex optimization, and circuit theory. I have contributed to undergraduate and graduate education at universities in Switzerland, Taiwan, and Iran, covering both mathematical foundations and their applications in engineering.</p>
+  <p>My teaching experience bridges mathematical foundations, computational methods, and engineering applications. I have contributed to undergraduate and graduate education at universities in Switzerland, Taiwan, and Iran, covering topics in mathematical analysis, convex optimization, circuit theory, signal processing, data science, and machine learning. My teaching spans diverse academic disciplines, including electrical and computer engineering, civil and mechanical engineering, robotics, computer science, and mathematics.</p>
 
   <h2>Teaching Assistant Experience</h2>
 
