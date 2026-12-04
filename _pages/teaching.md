@@ -40,6 +40,24 @@ nav_order: 4
     margin: 0 0 .2rem;
     line-height: 1.4;
   }
+  .teaching-content .teaching-epfl > h3 {
+    color: #E1001A;
+  }
+  .teaching-content .teaching-nthu > h3 {
+    color: #713B91;
+  }
+  .teaching-content .teaching-guilan > h3 {
+    color: #197044;
+  }
+  html[data-theme='dark'] .teaching-content .teaching-epfl > h3 {
+    color: #FF6B79;
+  }
+  html[data-theme='dark'] .teaching-content .teaching-nthu > h3 {
+    color: #C5A1EB;
+  }
+  html[data-theme='dark'] .teaching-content .teaching-guilan > h3 {
+    color: #70C99B;
+  }
   .teaching-content .teaching-meta {
     font-size: .9rem;
     font-weight: 400;
@@ -75,7 +93,7 @@ nav_order: 4
 
   <h2>Teaching Experience</h2>
 
-  <section class="teaching-university">
+  <section class="teaching-university teaching-epfl">
     <h3>École Polytechnique Fédérale de Lausanne (EPFL)</h3>
     <p class="teaching-meta">Switzerland · Teaching Assistant</p>
 
@@ -104,7 +122,7 @@ nav_order: 4
     </div>
   </section>
 
-  <section class="teaching-university">
+  <section class="teaching-university teaching-nthu">
     <h3>National Tsing Hua University (NTHU)</h3>
     <p class="teaching-meta">Taiwan · Teaching Assistant</p>
 
@@ -115,7 +133,7 @@ nav_order: 4
     </div>
   </section>
 
-  <section class="teaching-university">
+  <section class="teaching-university teaching-guilan">
     <h3>University of Guilan</h3>
     <p class="teaching-meta">Iran · Teaching Assistant</p>
 
