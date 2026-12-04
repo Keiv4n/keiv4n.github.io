@@ -259,6 +259,9 @@ body.academic-site {
 }
 .academic-site .news .news-scroll { overflow-y: auto; }
 .academic-site #news .news-scroll { max-height: min(48vh, 460px) !important; min-height: 0; }
+@media(min-width:992px) {
+  .academic-site #news .news-scroll { max-height: min(28.8vh, 276px) !important; }
+}
 .academic-site .academic-page .news .news-scroll { max-height: none !important; overflow-y: visible; }
 @media(max-width:575.98px) {
   .academic-site .news table th { padding-right: .65rem; font-size: .78rem; }
