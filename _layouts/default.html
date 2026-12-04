@@ -10,15 +10,21 @@
   </head>
 
   <!-- Body -->
-  <body class="{% if site.navbar_fixed %}fixed-top-nav{% endif %} {% unless site.footer_fixed %}sticky-bottom-footer{% endunless %}">
+  <body class="academic-site {% if site.navbar_fixed %}fixed-top-nav{% endif %} {% unless site.footer_fixed %}sticky-bottom-footer{% endunless %}">
 
     <!-- Header -->
     {%- include header.html %}
 
     <!-- Content -->
-    <div class="container mt-5">
-      {{ content }}
-    </div>
+    <main id="site-content" class="academic-main{% if page.url == '/' or page.layout == 'about' %} academic-main-home{% endif %}">
+      {% if page.url == '/' or page.layout == 'about' %}
+        {{ content }}
+      {% else %}
+        <div class="container academic-container academic-page-container">
+          {{ content }}
+        </div>
+      {% endif %}
+    </main>
 
     <!-- Footer -->
     {%- include footer.html %}
