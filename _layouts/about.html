@@ -1,124 +1,70 @@
 ---
 layout: default
 ---
-<!-- about.html -->
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500&amp;display=swap">
-<style>
-  .home-profile-panel {
-    text-align: center;
-    padding: .5rem 0 0;
-    margin: 0 auto 1.5rem;
-  }
-  .home-profile-panel figure {
-    margin: 0 auto 1rem;
-    width: 70%;
-    max-width: 270px;
-  }
-  .home-profile-panel img {
-    width: 100%;
-    height: auto;
-    display: block;
-    margin: 0 auto;
-  }
-  .home-profile-panel .home-profile-name {
-    font-family: Montserrat, Roboto, sans-serif;
-    font-size: 1.8rem;
-    font-weight: 400;
-    line-height: 1.25;
-    letter-spacing: -.025em;
-    margin: .75rem 0 .45rem;
-    color: var(--global-text-color);
-  }
-  .home-profile-panel .home-profile-subtitle {
-    font-family: Roboto, sans-serif;
-    font-size: 1rem;
-    font-weight: 500;
-    line-height: 1.5;
-    color: var(--global-text-color-light);
-    margin: 0 auto;
-    max-width: 285px;
-  }
-  .home-profile-panel .home-profile-subtitle a {
-    font-weight: inherit;
-  }
-  /* The about layout alone gets a wider container on desktop. */
-  @media (min-width: 992px) {
-    body > .container.mt-5 {
-      max-width: 960px;
-    }
-    .home-profile-panel {
-      float: left;
-      width: 32%;
-      margin: 0 0 1.5rem;
-      padding: .4rem 0 0;
-    }
-    .home-profile-panel figure {
-      width: 100%;
-      max-width: 220px;
-    }
-    .home-profile-panel .home-profile-name {
-      font-size: 1.65rem;
-    }
-    .home-biography > p {
-      margin-left: calc(32% + 2rem);
-    }
-  }
-  @media (min-width: 1200px) {
-    body > .container.mt-5 {
-      max-width: 1200px;
-    }
-  }
-</style>
-<div class="post">
-  <article>
-    <header class="home-profile-panel">
-      {% if page.profile -%}
-        {%- if page.profile.image %}
+{%- capture full_name -%}
+  {%- if site.title == "blank" -%}
+    {{ site.first_name }}{% if site.middle_name and site.middle_name != "" %} {{ site.middle_name }}{% endif %} {{ site.last_name }}
+  {%- else -%}{{ site.title }}{%- endif -%}
+{%- endcapture -%}
+<section class="academic-section academic-about" id="about">
+  <div class="container academic-container">
+    <div class="academic-about-grid">
+      <header class="home-profile-panel">
+        {% if page.profile and page.profile.image %}
           {%- assign profile_image_path = page.profile.image | prepend: 'assets/img/' -%}
-          {% if page.profile.image_circular %}
-            {%- assign profile_image_class = "img-fluid rounded-circle" -%}
-          {% else %}
-            {%- assign profile_image_class = "img-fluid rounded" -%}
-          {% endif %}
-          {% include figure.html
-          path=profile_image_path
-          class=profile_image_class
-          alt=page.profile.image -%}
-        {% endif -%}
-      {% endif %}
-      <h1 class="home-profile-name">
-        {% if site.title == "blank" -%}{{ site.first_name }} {{ site.middle_name }} {{ site.last_name }}{%- else -%}{{ site.title }}{%- endif %}
-      </h1>
-      <p class="home-profile-subtitle">{{ page.subtitle }}</p>
-      {%- if page.profile.address %}
-      <div class="address">
-        {{ page.profile.address }}
+          {% include figure.html path=profile_image_path class="img-fluid academic-avatar" alt=full_name %}
+        {% endif %}
+        <div class="portrait-title">
+          <h1 class="home-profile-name">{{ full_name }}</h1>
+          <p class="home-profile-subtitle">{{ page.subtitle }}</p>
+        </div>
+        {% if page.profile.address %}
+          <div class="address">{{ page.profile.address }}</div>
+        {% endif %}
+        {% if site.enable_navbar_social or page.social %}
+          <div class="academic-network" aria-label="Academic and social profiles">
+            {% include social.html %}
+            {% assign cv_page = site.pages | where: "title", "CV" | first %}
+            {% if cv_page.cv_pdf %}
+              <a href="{{ cv_page.cv_pdf | prepend: '/assets/pdf/' | relative_url }}" title="Curriculum vitae" aria-label="Curriculum vitae"><i class="ai ai-cv" aria-hidden="true"></i></a>
+            {% endif %}
+          </div>
+          {% if page.social and site.contact_note %}<div class="contact-note">{{ site.contact_note }}</div>{% endif %}
+        {% endif %}
+      </header>
+      <div class="home-biography article-style">
+        {{ content }}
       </div>
-      {%- endif %}
+    </div>
+    {% if page.research_overview %}
+      <div class="academic-research-overview">
+        {% include home_research_overview.html %}
+      </div>
+    {% endif %}
+  </div>
+</section>
+{% if page.news %}
+<section class="academic-section academic-section-alt" id="news">
+  <div class="container academic-container academic-section-grid">
+    <header class="academic-section-heading">
+      <h2><a href="{{ '/news/' | relative_url }}">News</a></h2>
     </header>
-    <div class="clearfix home-biography" style="text-align: justify">
-      {{ content }}
+    <div class="academic-section-content">
+      {% include news.html %}
     </div>
-    <!-- News -->
-    {% if page.news -%}
-    <h2><a href="{{ '/news/' | relative_url }}" style="color: inherit;">News</a></h2>
-    {%- include news.html %}
-    {%- endif %}
-    <!-- Selected papers -->
-    {% if page.selected_papers -%}
-    <h2 style="margin-top: 2rem;"><a href="{{ '/publications/' | relative_url }}" style="color: inherit;">Selected Publications</a></h2>
-    {%- include selected_papers.html %}
-    {%- endif %}
-    <!-- Social -->
-    {%- if page.social %}
-    <div class="social">
-      <div class="contact-icons">
-        {% include social.html %}
-      </div>
-      <div class="contact-note">
-        {{ site.contact_note }}
-      </div>
+  </div>
+</section>
+{% endif %}
+{% if page.selected_papers %}
+<section class="academic-section" id="featured">
+  <div class="container academic-container academic-section-grid">
+    <header class="academic-section-heading">
+      <h2><a href="{{ '/publications/' | relative_url }}">Selected Publications</a></h2>
+    </header>
+    <div class="academic-section-content">
+      {% include selected_papers.html %}
+      <p class="academic-see-all"><a href="{{ '/publications/' | relative_url }}">All publications <i class="fas fa-arrow-right" aria-hidden="true"></i></a></p>
     </div>
-    {%- endif %}
-  </article>
-</div>
+  </div>
+</section>
+{% endif %}
