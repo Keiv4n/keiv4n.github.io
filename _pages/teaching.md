@@ -138,7 +138,7 @@ nav_order: 4
 </style>
 
 <div class="teaching-content">
-  <p>My teaching experience spans machine learning, data science, signal processing, applied mathematics, optimization, and electrical engineering. I have contributed to undergraduate and graduate education across several international universities, covering both mathematical foundations and practical engineering applications.</p>
+  <p>My teaching experience spans machine learning, data science, signal processing, mathematical analysis, convex optimization, and circuit theory. I have contributed to undergraduate and graduate education at universities in Switzerland, Taiwan, and Iran, covering both mathematical foundations and their applications in engineering.</p>
 
   <h2>Teaching Assistant Experience</h2>
 
@@ -154,13 +154,13 @@ nav_order: 4
 
       <div class="teaching-course">
         <h4>Data Science for Infrastructure Condition Monitoring</h4>
-        <p class="teaching-meta">CIVIL-332 · Spring 2023, 2024, 2025, 2026</p>
+        <p class="teaching-meta">Spring 2023, 2024, 2025, 2026</p>
         <p>Signal processing, feature extraction, anomaly detection, classification, and explainable machine learning for infrastructure condition monitoring.</p>
       </div>
 
       <div class="teaching-course">
         <h4>Machine Learning for Predictive Maintenance Applications</h4>
-        <p class="teaching-meta">CIVIL-426 · Fall 2023, 2024, 2026</p>
+        <p class="teaching-meta">Fall 2023, 2024, 2026</p>
         <p>Machine learning for fault detection, fault diagnosis, prognostics, and remaining useful lifetime prediction in engineered systems.</p>
       </div>
 
