@@ -265,7 +265,7 @@ body.academic-site {
   .academic-site #news .news-scroll { max-height: 50vh !important; }
 }
 
-/* Publications: compact outline links and media to the right, like academic stream entries. */
+/* Publications: compact outline links and media to the left. */
 .academic-site .publications { margin: 0; }
 .academic-site .publications ol.bibliography { margin: 0; padding: 0; list-style: none; }
 .academic-site .publications ol.bibliography li { margin: 0 0 1.8rem; }
@@ -273,13 +273,14 @@ body.academic-site {
 .academic-site .publications ol.bibliography li[hidden] { display: none !important; }
 .academic-publication {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-columns: auto minmax(0, 1fr);
   column-gap: 1rem;
   align-items: start;
 }
-.academic-publication-body { grid-column: 1; grid-row: 1; min-width: 0; }
-.academic-publication-media { grid-column: 2; grid-row: 1; max-width: 150px; text-align: right; }
+.academic-publication-body { grid-column: 2; grid-row: 1; min-width: 0; }
+.academic-publication-media { grid-column: 1; grid-row: 1; max-width: 150px; text-align: left; }
 .academic-publication-media--empty { display: none; }
+.academic-publication-media--empty + .academic-publication-body { grid-column: 1 / -1; }
 .academic-site .publications .academic-publication-media figure { margin: 0; }
 .academic-site .publications .academic-publication-media img.preview {
   display: block; width: 150px; max-width: 100%; min-width: 0; height: auto;
