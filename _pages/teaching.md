@@ -181,7 +181,7 @@ nav_order: 4
   <section class="teaching-university teaching-nthu">
     <header class="teaching-university-header">
       <div class="teaching-logo">
-        <img src="https://archives.lib.nthu.edu.tw/history/emblem/image/emblem03-02.jpg" alt="National Tsing Hua University round emblem" loading="lazy" decoding="async" onerror="this.hidden=true;">
+        <img src="{{ '/assets/img/teaching/nthu-round-seal.svg' | relative_url }}" alt="National Tsing Hua University round emblem" loading="lazy" decoding="async" onerror="this.hidden=true;">
       </div>
       <h3>National Tsing Hua University (NTHU)</h3>
       <p class="teaching-meta">Taiwan</p>
