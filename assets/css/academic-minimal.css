@@ -167,13 +167,13 @@ body.academic-site {
 }
 .home-profile-panel .home-profile-subtitle {
   font-size: 1rem;
-  font-weight: 700;
+  font-weight: 400;
   line-height: 1.4;
   color: var(--academic-muted);
   max-width: 340px;
   margin: 0 auto;
 }
-.home-profile-panel .home-profile-subtitle a { font-weight: inherit; }
+.home-profile-panel .home-profile-subtitle a { font-weight: 700; }
 .academic-network {
   display: flex;
   flex-wrap: wrap;
@@ -194,7 +194,7 @@ body.academic-site {
   font-size: 1rem;
   font-weight: 400;
   line-height: 1.65;
-  text-align: left;
+  text-align: justify;
 }
 .academic-research-overview { max-width: 800px; margin: 2rem auto 0; }
 .academic-research-overview img { width: 100%; height: auto; }
@@ -224,7 +224,7 @@ body.academic-site {
   color: var(--academic-muted); font-size: .95rem; margin: .4rem 0 0;
 }
 .academic-article { min-width: 0; }
-.academic-site .academic-article > p, .academic-site .academic-article > div > p { text-align: left; }
+.academic-site .academic-article > p, .academic-site .academic-article > div > p { text-align: justify; }
 .academic-site .academic-article img { max-width: 100%; height: auto; }
 .academic-site .academic-article img.z-depth-1 { box-shadow: none !important; }
 .academic-site .academic-article h2 { margin: 1.5rem 0 .75rem; }
@@ -238,7 +238,7 @@ body.academic-site {
   font-family: Roboto, sans-serif;
   font-size: 1rem;
   line-height: 1.65;
-  text-align: left;
+  text-align: justify;
   padding: .45rem .6rem .45rem 0;
   vertical-align: top;
   font-weight: 400;
@@ -343,7 +343,7 @@ body.academic-site {
 
 /* Teaching: keep institution marks and complete course text in a clean list. */
 .academic-site .teaching-content { font-family: Roboto, sans-serif; font-size: 1rem; line-height: 1.65; }
-.academic-site .teaching-content > p { text-align: left; }
+.academic-site .teaching-content > p { text-align: justify; }
 .academic-site .teaching-content h2 { margin: 1.75rem 0 0; }
 .teaching-university {
   display: grid; grid-template-columns: minmax(0, 190px) minmax(0, 1fr);
@@ -361,7 +361,7 @@ body.academic-site {
 .academic-site .teaching-university-header .teaching-meta { text-align: center; }
 .teaching-courses { display: flex; flex-direction: column; gap: 1.15rem; min-width: 0; }
 .academic-site .teaching-course h4 { font-size: 1rem; font-weight: 700; line-height: 1.4; margin: 0 0 .2rem; }
-.academic-site .teaching-course p:last-child { margin: .35rem 0 0; text-align: left; }
+.academic-site .teaching-course p:last-child { margin: .35rem 0 0; text-align: justify; }
 @media(max-width:767.98px) {
   .teaching-university { grid-template-columns: minmax(0,1fr); gap: 1.1rem; }
   .teaching-university-header { display: grid; grid-template-columns: 90px minmax(0,1fr); gap: 0 .8rem; align-items: center; text-align: left; }
@@ -378,7 +378,7 @@ body.academic-site {
 .open-data-icon { color: var(--global-theme-color); font-size: 1.3rem; margin-bottom: .6rem; }
 .open-data-type { color: var(--academic-muted); font-size: .68rem; text-transform: uppercase; letter-spacing: .05em; margin-bottom: .2rem; }
 .academic-site .academic-article .open-data-card h2 { font-size: 1.25rem; font-weight: 700; line-height: 1.3; margin: 0 0 .5rem; }
-.academic-site .open-data-card p { font-size: .92rem; line-height: 1.65; margin-bottom: .8rem; text-align: left; }
+.academic-site .open-data-card p { font-size: .92rem; line-height: 1.65; margin-bottom: .8rem; text-align: justify; }
 .open-data-tags { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 1rem; }
 .open-data-tag { border: 1px solid var(--global-divider-color); border-radius: 3px; color: var(--academic-muted); padding: 2px 6px; font-size: .68rem; }
 .open-data-link { display: inline-flex; align-items: center; gap: 7px; font-size: .82rem; margin-top: auto; font-weight: 700; }
@@ -401,3 +401,10 @@ body.academic-site {
 @media(prefers-reduced-motion:reduce) {
   html.transition, html.transition * { transition: none !important; }
 }
+
+/* Keep dates, labels and profile headings aligned independently of prose. */
+.academic-site .news table th { text-align: left; }
+.academic-site .academic-article .teaching-meta { text-align: left; }
+.academic-site .academic-article .teaching-university-header .teaching-meta { text-align: center; }
+@media(max-width:767.98px) { .academic-site .academic-article .teaching-university-header .teaching-meta { text-align: left; } }
+.academic-site .post-content p { text-align: justify; }
