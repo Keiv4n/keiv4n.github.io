@@ -11,11 +11,11 @@ nav_order: 3.5
 <div class="open-data-grid">
   <article class="open-data-card">
     <div class="open-data-icon" aria-hidden="true"><i class="fas fa-network-wired"></i></div>
-    <div class="open-data-type">Synthetic dataset</div>
-    <h2><a href="https://epfl-imos.github.io/sdh/">SDH</a></h2>
-    <p><strong>Synthetic District Heating Network.</strong> A simulation-based benchmark generated using TESPy, with thermal and hydraulic sensor signals and physics-derived information for evaluating virtual sensing and graph-based learning.</p>
+    <div class="open-data-type">Simulated dataset</div>
+    <h2><a href="https://epfl-imos.github.io/sdh/">SimDH</a></h2>
+    <p><strong>Simulated District Heating Dataset for Network-Wide Monitoring.</strong> A simulation-based benchmark generated using TESPy, with thermal and hydraulic sensor signals and physics-derived information for evaluating virtual sensing and graph-based learning.</p>
     <div class="open-data-tags"><span class="open-data-tag">Simulation</span><span class="open-data-tag">Soft sensing</span><span class="open-data-tag">Graph learning</span></div>
-    <a class="open-data-link" href="https://epfl-imos.github.io/sdh/" aria-label="Explore the SDH dataset">Explore dataset <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+    <a class="open-data-link" href="https://epfl-imos.github.io/sdh/" aria-label="Explore the SimDH dataset">Explore dataset <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
   </article>
   <article class="open-data-card">
     <div class="open-data-icon" aria-hidden="true"><i class="fas fa-flask"></i></div>
